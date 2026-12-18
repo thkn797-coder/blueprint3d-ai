@@ -1,6 +1,6 @@
-# Blueprint3D AI
+# Blueprint3D AI (`blueprint3d-ai`)
 
-Transform 2D architectural floor plans and blueprints (PNG, JPG, or PDF) into dimensionally honest, interactive 3D building models directly in the browser.
+AI-powered 2D floor plan to interactive 3D conversion. Transform 2D architectural floor plans and blueprints (PNG, JPG, or PDF) into dimensionally honest, interactive 3D building models directly in the browser.
 
 ## Core Architecture (Hybrid Geometry + AI Meaning)
 

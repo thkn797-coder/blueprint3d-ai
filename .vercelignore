@@ -1,0 +1,12 @@
+node_modules
+.next
+.vercel
+.env
+.env.local
+.env.*.local
+ml/venv
+ml/data
+ml/checkpoints
+ml/__pycache__
+*.pt
+*.pth

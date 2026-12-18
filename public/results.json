@@ -1,0 +1,92 @@
+{
+  "datasetNote": "Synthetic, held-out test split of 400 images (256x256)",
+  "testSize": 400,
+  "seeds": {
+    "train": 42,
+    "val": 1042,
+    "test": 2042
+  },
+  "epochsTrained": 3,
+  "trainingMinutes": 22.66,
+  "unetStatus": "U-Net trained & evaluated",
+  "baseline": {
+    "iou": 0.7743,
+    "f1": 0.8654,
+    "precision": 0.8038,
+    "recall": 0.958,
+    "roomCountAccuracy": 0.1425,
+    "areaMapePct": 19.55,
+    "meanMsCpu": 1.89
+  },
+  "unet": {
+    "iou": 0.9804,
+    "f1": 0.99,
+    "precision": 0.983,
+    "recall": 0.9973,
+    "roomCountAccuracy": 0.2075,
+    "areaMapePct": 12.8,
+    "meanMsCpu": 94.88
+  },
+  "failures": [
+    {
+      "method": "Baseline",
+      "caseIndex": 0,
+      "iou": 0.0822,
+      "imagePath": "/failures/baseline_worst_1.png"
+    },
+    {
+      "method": "Baseline",
+      "caseIndex": 1,
+      "iou": 0.089,
+      "imagePath": "/failures/baseline_worst_2.png"
+    },
+    {
+      "method": "Baseline",
+      "caseIndex": 2,
+      "iou": 0.0938,
+      "imagePath": "/failures/baseline_worst_3.png"
+    },
+    {
+      "method": "Baseline",
+      "caseIndex": 3,
+      "iou": 0.0996,
+      "imagePath": "/failures/baseline_worst_4.png"
+    },
+    {
+      "method": "Baseline",
+      "caseIndex": 4,
+      "iou": 0.1147,
+      "imagePath": "/failures/baseline_worst_5.png"
+    },
+    {
+      "method": "U-Net",
+      "caseIndex": 0,
+      "iou": 0.8757,
+      "imagePath": "/failures/unet_worst_1.png"
+    },
+    {
+      "method": "U-Net",
+      "caseIndex": 1,
+      "iou": 0.8791,
+      "imagePath": "/failures/unet_worst_2.png"
+    },
+    {
+      "method": "U-Net",
+      "caseIndex": 2,
+      "iou": 0.8799,
+      "imagePath": "/failures/unet_worst_3.png"
+    },
+    {
+      "method": "U-Net",
+      "caseIndex": 3,
+      "iou": 0.8811,
+      "imagePath": "/failures/unet_worst_4.png"
+    },
+    {
+      "method": "U-Net",
+      "caseIndex": 4,
+      "iou": 0.8825,
+      "imagePath": "/failures/unet_worst_5.png"
+    }
+  ]
+}
